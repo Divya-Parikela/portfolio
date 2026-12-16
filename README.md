@@ -1,15 +1,13 @@
 # Divya Parikela portfolio
 
 ## Structure
-portfolio/
   index.html
-  css/style.css
-  js/script.js
-  assets/        (put profile.jpg here)
+  style.css
+  script.js
   README.md
 
 ## Run locally
-Unzip, then double-click index.html. Or run `python -m http.server 8000`
+open index.html in your browser
 in this folder and open http://localhost:8000
 
 ## Personalise (in index.html)
